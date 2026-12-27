@@ -7,6 +7,7 @@ Changelog
 CrazyOptimist
 dblock
 dedman
+Dependabot
 Doubrovkine
 dropdowns
 duffn
@@ -34,6 +35,7 @@ RSpec
 RuboCop
 rubocop
 RubyGems
+SHAs
 SlackRubyBotServer
 SlackRubyBotServerEventsRelease
 subclasses
